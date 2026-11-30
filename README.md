@@ -91,7 +91,7 @@ BhashaBuddy/
 ### 1. Clone the repository
 
 ```bash
-git clone <[YOUR_GITHUB_REPOSITORY_URL](https://github.com/Pradhyumna2007/BhashaBuddy)>
+git clone <https://github.com/Pradhyumna2007/BhashaBuddy>
 cd BhashaBuddy
 ```
 
