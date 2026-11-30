@@ -162,7 +162,7 @@ These are proposed future enhancements and are not claimed as completed features
 
 ## Project Demonstration
 
-**YouTube Demo:** [Add your YouTube video link here]
+**YouTube Demo:** https://youtu.be/09SBbe1E69s
 
 The demonstration covers the application dashboard, voice-based transaction entry, payment and credit classification, transaction confirmation and customer balance queries.
 
