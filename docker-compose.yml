@@ -1,0 +1,20 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["5000:5000"]
+    environment:
+      WHISPER_MODEL: small
+      WHISPER_DEVICE: cpu
+      WHISPER_COMPUTE_TYPE: int8
+      DATABASE_PATH: /app/data/bhashabuddy.db
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+    volumes:
+      - bhasha_data:/app/data
+      - whisper_cache:/root/.cache/huggingface
+  frontend:
+    build: ./frontend
+    ports: ["5173:5173"]
+    depends_on: [backend]
+volumes:
+  bhasha_data:
+  whisper_cache:
